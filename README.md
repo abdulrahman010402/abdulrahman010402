@@ -1,12 +1,12 @@
-# Hi, I'm Abdulrahman Mohammed 👋
+# أهلاً، أنا عبدالرحمن محمد 👋
 
-Software Engineering student (semester 6) from Sudan. I build web apps with JavaScript and TypeScript, and I care about clean, usable products.
+طالب هندسة برمجيات (الفصل السادس) من السودان. أبني تطبيقات ويب بـ JavaScript و TypeScript، وبهتم بالمنتجات النظيفة وسهلة الاستخدام.
 
-## What I'm working on
-- 🛒 A 3D e-commerce store (Next.js, TypeScript, Prisma, Docker)
-- 🎨 [Smart Brand Poster Studio](https://github.com/abdulrahman010402/smart-brand-poster-studio): an offline, bilingual (Arabic/English) social media poster generator. [Live demo](https://abdulrahman010402.github.io/smart-brand-poster-studio/)
+## شغال على شنو
+- 🛒 متجر إلكتروني ثلاثي الأبعاد (Next.js, TypeScript, Prisma, Docker)
+- 🎨 [استوديو البوسترات الذكي](https://github.com/abdulrahman010402/smart-brand-poster-studio): مولّد بوسترات سوشيال ميديا بيشتغل بدون إنترنت وبالعربي والإنجليزي. [تجربة مباشرة](https://abdulrahman010402.github.io/smart-brand-poster-studio/)
 
-## Tech
+## التقنيات
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
@@ -14,10 +14,10 @@ Software Engineering student (semester 6) from Sudan. I build web apps with Java
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-## Currently learning
-AI and expert systems, rapid development methods, software testing.
+## بتعلم حالياً
+الذكاء الاصطناعي والنظم الخبيرة، طرق التطوير السريع، واختبار البرمجيات.
 
-## Contact
-📍 Sudan  
+## التواصل
+📍 السودان  
 📫 [abdulrahman010402@gmail.com](mailto:abdulrahman010402@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/abdelrahman-mohammed-8a2883327)
+💼 [لينكدإن](https://www.linkedin.com/in/abdelrahman-mohammed-8a2883327)
